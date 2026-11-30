@@ -44,7 +44,7 @@ export type WordpressPost = {
   };
 };
 
-async function wordpressFetch<T>(path: string): Promise<T> {
+async function wordpressRequest<T>(path: string) {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 15000);
   try {
@@ -56,10 +56,44 @@ async function wordpressFetch<T>(path: string): Promise<T> {
       throw new Error(`Erro ao consultar o WordPress: ${response.status}`);
     }
 
-    return (await response.json()) as T;
+    return { data: (await response.json()) as T, headers: response.headers };
   } finally {
     clearTimeout(timeout);
   }
+}
+
+async function wordpressFetch<T>(path: string): Promise<T> {
+  const { data } = await wordpressRequest<T>(path);
+  return data;
+}
+
+type SitemapPost = {
+  slug: string;
+  modified_gmt: string | null;
+  content: { protected: boolean };
+};
+
+export async function getSitemapPosts() {
+  const posts = new Map<string, SitemapPost>();
+  let totalPages = 1;
+
+  for (let page = 1; page <= totalPages; page += 1) {
+    const { data, headers } = await wordpressRequest<SitemapPost[]>(
+      `/posts?status=publish&orderby=id&order=asc&per_page=100&page=${page}&_fields=slug,modified_gmt,content.protected`,
+    );
+    if (page === 1) {
+      const count = headers.get("X-WP-TotalPages");
+      totalPages = count === null && data.length < 100 ? 1 : Number(count ?? NaN);
+      if (!Number.isSafeInteger(totalPages) || totalPages < 0) {
+        throw new Error("Paginação inválida no sitemap do WordPress");
+      }
+    }
+    for (const post of data) {
+      if (post.slug && !post.content?.protected) posts.set(post.slug, post);
+    }
+  }
+
+  return [...posts.values()];
 }
 
 export function getPosts(limit = 24) {

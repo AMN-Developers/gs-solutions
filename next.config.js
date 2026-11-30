@@ -5,7 +5,15 @@ const withPWA = require("next-pwa")({
   dest: "public",
   register: true,
   skipWaiting: true,
-  runtimeCaching,
+  publicExcludes: ["!noprecache/**/*", "!robots.txt", "!sitemap*.xml"],
+  runtimeCaching: [
+    {
+      urlPattern: ({ url, sameOrigin }) =>
+        sameOrigin && /^\/(?:robots\.txt|(?:server-)?sitemap(?:-\d+)?\.xml)$/.test(url.pathname),
+      handler: "NetworkOnly",
+    },
+    ...runtimeCaching,
+  ],
   disable: process.env.NODE_ENV === "development",
 });
 

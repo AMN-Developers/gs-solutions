@@ -99,6 +99,7 @@ export default function Layout({ children, route }: LayoutProps) {
               label="calculadora de diluição"
             />
             <NavPopover label="empresa">
+              <NavItem href="/quem-somos" route={route} label="Quem somos" />
               <NavItem
                 href="/certificado"
                 route={route}
@@ -251,6 +252,11 @@ export default function Layout({ children, route }: LayoutProps) {
                 toggleMainDrawer={onToggle}
               />
               <MobileItemsCollapse label="Empresa">
+                <MobileItems
+                  label="Quem somos"
+                  href="/quem-somos"
+                  toggleMainDrawer={onToggle}
+                />
                 <MobileItems
                   label="Certificados e Homologações"
                   href="/certificado"

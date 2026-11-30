@@ -17,8 +17,6 @@ import {
   Text,
 } from "@chakra-ui/react";
 import MotionLayout from "@/components/MotionLayout";
-import TabsHistory from "@/components/TabsHistory";
-import VideoFrame from "@/components/iFrame";
 import { homeFaqs as faqItems } from "@/libs/siteFaqs";
 
 const SITE_URL =
@@ -439,25 +437,29 @@ export default function Home() {
             </Box>
           </Grid>
 
-          {/* Bloco institucional preservado, oculto conforme revisão de 14/10/2026.
-          <Box as="section" mt={{ base: 12, md: 16 }} pt={{ base: 12, md: 16 }} borderTopWidth="1px" borderColor="gray.200">
-            <Grid templateColumns={{ base: "1fr", lg: "1.05fr .95fr" }} gap={{ base: 8, lg: 10 }} bg="linear-gradient(135deg, #18183b 0%, #2f4f87 100%)" borderRadius="2xl" p={{ base: 5, md: 8 }} color="white" alignItems="stretch">
-              <Box pr={{ base: 0, lg: 10 }} borderRightWidth={{ base: 0, lg: "1px" }} borderColor="whiteAlpha.300">
-                <Text color="#06EC46" fontWeight="bold" textTransform="uppercase" letterSpacing="widest" fontSize="sm" mb={3}>Institucional</Text>
-                <Heading as="h2" size="lg" mb={2}>Conheça a G&S Home Solutions</Heading>
-                <Text color="whiteAlpha.900" mb={5}>Tecnologia, conhecimento técnico e soluções profissionais para cada etapa do seu trabalho.</Text>
-                <VideoFrame embedID="nQQ8AF8-otE" title="Vídeo institucional G&S Home Solutions" ariaDescription="Vídeo de apresentação da G&S Home Solutions" />
-              </Box>
-              <Box>
-                <Text color="#06EC46" fontWeight="bold" textTransform="uppercase" letterSpacing="widest" fontSize="sm" mb={3}>Nossa história desde 2015</Text>
-                <Heading as="h2" fontSize={{ base: "2xl", md: "3xl" }} mb={3}>Evolução técnica construída junto ao mercado.</Heading>
-                <Text color="whiteAlpha.900" mb={5}>Conheça os marcos, produtos e decisões que construíram a trajetória da G&S Home Solutions.</Text>
-                <TabsHistory />
-              </Box>
-            </Grid>
-          </Box>
-
-          */}
+          <Stack
+            as="section"
+            mt={{ base: 12, md: 16 }}
+            p={{ base: 6, md: 9 }}
+            spacing={4}
+            bg="#EBF8FF"
+            borderRadius="2xl"
+            color="#182b4d"
+            align="flex-start"
+          >
+            <Heading as="h2" fontSize={{ base: "2xl", md: "3xl" }}>
+              Conheça a G&amp;S Home Solutions
+            </Heading>
+            <Text maxW="2xl" color="gray.700">
+              Desde 2015, desenvolvemos em Suzano (SP) produtos para higienização
+              profissional, impermeabilização de tecidos e limpeza de superfícies.
+              Conheça a trajetória da empresa e o trabalho por trás das linhas
+              Lótus e Limpoo.
+            </Text>
+            <Button as={Link} href="/quem-somos" colorScheme="green">
+              Sobre a G&amp;S Home Solutions
+            </Button>
+          </Stack>
 
           <SimpleGrid
             as="section"

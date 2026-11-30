@@ -39,7 +39,7 @@ const products = [
       "Detergente de pH neutro desenvolvido para higienização têxtil. No Power Trio, contribui para a remoção das sujidades durante o processo de limpeza.",
     bulletin:
       "https://drive.google.com/file/d/1xVGjbNlEF_o50gbs0oNZn3WStKOPjIet/view",
-    fds: "https://drive.google.com/file/d/16Xs6j3xNJNIFpJcxRvQXlDrHqEV7fx2C/view?usp=sharing",
+    fds: "https://drive.google.com/file/d/16Xs6j3xNJNIFpJcxRvQXlDrHqEV7fx2C/view?usp=drive_link",
   },
   {
     id: "pre-imper",
@@ -54,7 +54,7 @@ const products = [
     detail:
       "Potencializa a ação do All-01 na higienização e auxilia na neutralização de residuais tensoativos. Consulte o boletim técnico para os procedimentos de neutralização antes da impermeabilização.",
     bulletin:
-      "https://drive.google.com/file/d/1NYc-V3y0QMJ1k5rPFsmrHrr_sB3n_1uZ/view",
+      "https://drive.google.com/file/d/1I6f2-ijopO-ZqrFSoLgvMcVtKfxE7w1B/view?usp=drive_link",
     fds: "https://drive.google.com/file/d/19bfsy-3eQSKeTobJi7Af19AdR222aKAS/view?usp=drive_link",
   },
   {
@@ -70,7 +70,7 @@ const products = [
     detail:
       "Alvejante à base de percarbonato de sódio que contribui para o tratamento de manchas oxidáveis. A aplicação deve seguir as orientações técnicas e os cuidados próprios de cada tecido.",
     bulletin:
-      "https://drive.google.com/file/d/1ygYtBWjLxFyCyJfI4WGK4ftB4U-pNzZe/view",
+      "https://drive.google.com/file/d/1DHsgorsQ1zuEvB08uz6lOhG21vGid13B/view?usp=drive_link",
     fds: "https://drive.google.com/file/d/1rOvw5qUBlnb6KmL94cpzCOMBjuhSKx9k/view?usp=drive_link",
   },
 ];

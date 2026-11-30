@@ -36,6 +36,9 @@ export default function FooterNav({ openDrawer }: FooterNavProps) {
         <ChakraLink as={Link} href="/">
           Home
         </ChakraLink>
+        <ChakraLink as={Link} href="/quem-somos">
+          Quem somos
+        </ChakraLink>
         <Button
           color={"white"}
           fontWeight={"thin"}

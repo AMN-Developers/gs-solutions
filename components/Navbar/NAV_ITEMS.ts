@@ -64,6 +64,10 @@ export const NAV_ITEMS: Array<NavItem> = [
     label: "Empresa",
     children: [
       {
+        label: "Qume somos",
+        href: "/quem-somos",
+      },
+      {
         label: "Certificados e Homologações",
         href: "/certificado",
       },

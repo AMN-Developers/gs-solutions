@@ -513,7 +513,7 @@ export default function Auto() {
                         size={"sm"}
                         onClick={() =>
                           window.open(
-                            "https://drive.google.com/file/d/16Xs6j3xNJNIFpJcxRvQXlDrHqEV7fx2C/view?usp=sharing",
+                            "https://drive.google.com/file/d/16Xs6j3xNJNIFpJcxRvQXlDrHqEV7fx2C/view?usp=drive_link",
                           )
                         }
                       >
@@ -552,7 +552,7 @@ export default function Auto() {
                         size={"sm"}
                         onClick={() =>
                           window.open(
-                            "https://drive.google.com/file/d/1NYc-V3y0QMJ1k5rPFsmrHrr_sB3n_1uZ/view",
+                            "https://drive.google.com/file/d/1I6f2-ijopO-ZqrFSoLgvMcVtKfxE7w1B/view?usp=drive_link",
                           )
                         }
                       >
@@ -603,7 +603,7 @@ export default function Auto() {
                         size={"sm"}
                         onClick={() =>
                           window.open(
-                            "https://drive.google.com/file/d/1ygYtBWjLxFyCyJfI4WGK4ftB4U-pNzZe/view",
+                            "https://drive.google.com/file/d/1DHsgorsQ1zuEvB08uz6lOhG21vGid13B/view?usp=drive_link",
                           )
                         }
                       >
@@ -709,7 +709,7 @@ export default function Auto() {
                         size={"sm"}
                         onClick={() =>
                           window.open(
-                            "https://drive.google.com/file/d/1Is7vwtyHfiocnTIY3OXhZqFv75MHf7UF/view",
+                            "https://drive.google.com/file/d/1EboGdmXwaD7RPbXa89BXgpt2ZwMsNr7A/view?usp=drive_link",
                           )
                         }
                       >

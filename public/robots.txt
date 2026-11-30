@@ -4,7 +4,7 @@ Allow: /
 Disallow: /admin
 
 # Host
-Host: https://www.gshomesolutions.com.br/
+Host: https://www.gshomesolutions.com.br
 
 # Sitemaps
 Sitemap: https://www.gshomesolutions.com.br/sitemap.xml

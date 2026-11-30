@@ -246,7 +246,7 @@ export const CATALOG_ITEMS_HIGI: Array<Product> = [
       },
     ],
     fds: "https://drive.google.com/file/d/1812UT23wqS8lAUoYCRilI42BdLqvg4be/view?usp=drive_link",
-    boletim: "https://drive.google.com/file/d/1Is7vwtyHfiocnTIY3OXhZqFv75MHf7UF/view",
+    boletim: "https://drive.google.com/file/d/1EboGdmXwaD7RPbXa89BXgpt2ZwMsNr7A/view?usp=drive_link",
     alt: "Produto Hydra Leder da Lótus Solutions, um hidratante impermeabilizante de couro que tem função 4x1."
   },
 ];
@@ -286,8 +286,8 @@ export const CATALOG_ITEMS_VEG: Array<Product> = [
         filter: "raw",
       },
     ],
-    fds: "https://drive.google.com/file/d/16Xs6j3xNJNIFpJcxRvQXlDrHqEV7fx2C/view?usp=sharing",
-    boletim: "https://drive.google.com/file/d/1NYc-V3y0QMJ1k5rPFsmrHrr_sB3n_1uZ/view",
+    fds: "https://drive.google.com/file/d/16Xs6j3xNJNIFpJcxRvQXlDrHqEV7fx2C/view?usp=drive_link",
+    boletim: "https://drive.google.com/file/d/1xVGjbNlEF_o50gbs0oNZn3WStKOPjIet/view",
     alt: "Produto ALL01 da Lótus Solutions, um detergente universal de uso geral com alto poder de remoção."
   },
   {
@@ -325,7 +325,7 @@ export const CATALOG_ITEMS_VEG: Array<Product> = [
       },
     ],
     fds: "https://drive.google.com/file/d/19bfsy-3eQSKeTobJi7Af19AdR222aKAS/view?usp=drive_link",
-    boletim: "https://drive.google.com/file/d/1NYc-V3y0QMJ1k5rPFsmrHrr_sB3n_1uZ/view",
+    boletim: "https://drive.google.com/file/d/1I6f2-ijopO-ZqrFSoLgvMcVtKfxE7w1B/view?usp=drive_link",
     alt: "Produto Pré-Imper da Lótus Solutions, um neutralizador de agentes tensoativos."
   },
   {
@@ -363,7 +363,7 @@ export const CATALOG_ITEMS_VEG: Array<Product> = [
       },
     ],
     fds: "https://drive.google.com/file/d/1rOvw5qUBlnb6KmL94cpzCOMBjuhSKx9k/view?usp=drive_link",
-    boletim: "https://drive.google.com/file/d/1ygYtBWjLxFyCyJfI4WGK4ftB4U-pNzZe/view",
+    boletim: "https://drive.google.com/file/d/1DHsgorsQ1zuEvB08uz6lOhG21vGid13B/view?usp=drive_link",
     alt: "Produto Tira Manchas da Lótus Solutions, um removedor de manchas e sujeiras extremamente poderoso."
   },
   {
@@ -400,8 +400,7 @@ export const CATALOG_ITEMS_VEG: Array<Product> = [
         filter: "raw",
       },
     ],
-    zen: "https://drive.google.com/file/d/1laOGhoTuUZ9NRwTmBi_XJW-h4RE64z8A/view?usp=drive_link",
-    aura: "https://drive.google.com/file/d/1RUcpJn5No-44e9znRQZeaLUIDwJBhSba/view?usp=drive_link",
+    fds: "https://drive.google.com/file/d/1RUcpJn5No-44e9znRQZeaLUIDwJBhSba/view?usp=drive_link",
     boletim: "https://drive.google.com/file/d/1Ls29Xw5IDVKNJJsLBB6kipwgJ68jOf8_/view",
     alt: "Produto Max Fresh da Lótus Solutions, um neutralizador de odores bacteriostático e finalizador com odor de bambu."
   },
@@ -439,8 +438,7 @@ export const CATALOG_ITEMS_VEG: Array<Product> = [
         filter: "raw",
       },
     ],
-    zen: "https://drive.google.com/file/d/1laOGhoTuUZ9NRwTmBi_XJW-h4RE64z8A/view?usp=drive_link",
-    aura: "https://drive.google.com/file/d/1RUcpJn5No-44e9znRQZeaLUIDwJBhSba/view?usp=drive_link",
+    fds: "https://drive.google.com/file/d/1laOGhoTuUZ9NRwTmBi_XJW-h4RE64z8A/view?usp=sharing",
     boletim: "https://drive.google.com/file/d/1Ls29Xw5IDVKNJJsLBB6kipwgJ68jOf8_/view",
     alt: "Produto Max Fresh da Lótus Solutions, um neutralizador de odores bacteriostático e finalizador com odor de bambu."
   },
@@ -599,7 +597,7 @@ export const CATALOG_ITEMS_IMPER: Array<Product> = [
       },
     ],
     fds: "https://drive.google.com/file/d/1DoUpT7U-QZ1kQiPW-7nC2fGVmmzn_jfJ/view?usp=drive_link",
-    boletim: "https://drive.google.com/file/d/19H_15rc1IYTAG2c6MX3hDMgtW5pKJ1Rv/view",
+    boletim: "https://drive.google.com/file/d/1mqxXwcsjVkPjr967SJ7ftS1hueqm7nsE/view?usp=drive_link",
     alt: "Produto LÓTUS SAFE da Lótus Solutions, um impermeabilizante solvente não inflamável de secagem rápida."
   },
   {
@@ -789,7 +787,7 @@ export const CATALOG_ITEMS_IMPER: Array<Product> = [
       },
     ],
     fds: "https://drive.google.com/file/d/1812UT23wqS8lAUoYCRilI42BdLqvg4be/view?usp=drive_link",
-    boletim: "https://drive.google.com/file/d/1Is7vwtyHfiocnTIY3OXhZqFv75MHf7UF/view",
+    boletim: "https://drive.google.com/file/d/1EboGdmXwaD7RPbXa89BXgpt2ZwMsNr7A/view?usp=drive_link",
     alt: "Produto LÓTUS HYDRA LEDER da Lótus Solutions, um hidratante impermeabilizante de couro que tem função 4x1."
   },
 ];
