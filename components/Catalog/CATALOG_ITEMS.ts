@@ -514,7 +514,7 @@ export const CATALOG_ITEMS_IMPER: Array<Product> = [
       },
     ],
     fds: "https://drive.google.com/file/d/1Yj2WIJ7zNq7X4ykVUJt2jBBZ4f4tuTLY/view?usp=drive_link",
-    boletim: "https://drive.google.com/file/d/1N4nH1Nur7k0XBDuwZ51CGDZStX_9sTf/view?usp=drive_link",
+    boletim: "https://drive.google.com/file/d/1N4nH1-Nur7k0XBDuwZ51CGDZStX_9sTf/view?usp=drive_link",
     alt: "Produto LÓTUS FAST PRO da Lótus Solutions, um protetor de tecidos a base de solvente não inflamável com secagem rápida."
   },
   {
