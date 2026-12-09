@@ -223,6 +223,21 @@ export default function Product({
                       >
                         BOLETIM TÉCNICO
                       </Button>
+                      {selectedProduct.boletim_spray && (
+                        <Button
+                          onClick={() =>
+                            window.open(selectedProduct.boletim_spray, "_blank")
+                          }
+                          bgColor={`rgba(${selectedProduct.hover_color})`}
+                          color={"white"}
+                          _hover={{
+                            bgColor: `rgba(${selectedProduct.hover_color})`,
+                          }}
+                          fontSize={{ base: "xx-small", md: "md" }}
+                        >
+                          BOLETIM TÉCNICO SPRAY
+                        </Button>
+                      )}
                       <Button
                         bgColor={`rgba(${selectedProduct.hover_color})`}
                         color={"white"}

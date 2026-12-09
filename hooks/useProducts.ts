@@ -30,6 +30,7 @@ export interface Product {
   zen?: string;
   aura?: string;
   boletim: string;
+  boletim_spray?: string;
   category: Category[];
   recomended?: string;
   chamada: string;

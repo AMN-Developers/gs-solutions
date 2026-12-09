@@ -40,7 +40,7 @@ export const CATALOG_ITEMS_HIGI: Array<Product> = [
       },
     ],
     fds: "https://drive.google.com/file/d/1SqGkSOVaz7sIiK5MiqbP57EcXfsrry9x/view?usp=drive_link",
-    boletim: "https://drive.google.com/file/d/1JLBX2aSyFaroK05MXDzVh3tl5j09k9FM/view?usp=sharing",
+    boletim: "https://drive.google.com/file/d/16I_mhW51XQdUgEHQYmc5HW7IKWhCySt7/view?usp=drive_link",
     alt: "Produto Fix Flot da Lótus Solutions, um flotador concentrado para limpeza de tapetes e carpetes",
   },
   {
@@ -90,7 +90,7 @@ export const CATALOG_ITEMS_HIGI: Array<Product> = [
       },
     ],
     fds: "https://drive.google.com/file/d/1d-wKy6N7zKtBzRiTWwcJMGBgF3lF0pi4/view?usp=drive_link",
-    boletim: "https://drive.google.com/file/d/1CrKGlGXBZJnj3SEAeY9toQljV8wDf-8G/view?usp=sharing",
+    boletim: "https://drive.google.com/file/d/1o8LCl9YntQn2ZmpWkdSResu_bH7Sckul/view?usp=drive_link",
     alt: "Produto Multi-C da Lótus Solutions, um detergente alcalino para sujidade pesada",
   },
   {
@@ -128,7 +128,7 @@ export const CATALOG_ITEMS_HIGI: Array<Product> = [
       },
     ],
     fds: "https://drive.google.com/file/d/1PJjBMsFm4-PrNK_uqbXIi7aiRkmmoITH/view?usp=drive_link",
-    boletim: "https://drive.google.com/file/d/13ZKpJGS4tkwMLM288MR6hxzvrjsYj-n5/view",
+    boletim: "https://drive.google.com/file/d/116IvwpSJixEs0UpU_701W1cdGMvm9CaQ/view?usp=drive_link",
     alt: "Produto Desinfekt da Lótus Solutions, um desinfetante com efeito bactericida, bacteriostático e virucida sem odor."
   },
   {
@@ -167,7 +167,7 @@ export const CATALOG_ITEMS_HIGI: Array<Product> = [
       },
     ],
     fds: "https://drive.google.com/file/d/1aWurGNFm62FBX8tWoU2MMA6M-Z2x00ux/view?usp=drive_link",
-    boletim: "https://drive.google.com/file/d/14Seqgv-bX6rHzFc4MWghuPvr6IfDvx7c/view",
+    boletim: "https://drive.google.com/file/d/1GAvmogZpcW_PIs_4OcGs0imFM9j74pBn/view?usp=drive_link",
     alt: "Produto Citrusolv da Lótus Solutions, um detergente solvente natural e ecologicamente correto extremamente concentrado a base de D’limoneno."
   },
   {
@@ -401,7 +401,7 @@ export const CATALOG_ITEMS_VEG: Array<Product> = [
       },
     ],
     fds: "https://drive.google.com/file/d/1RUcpJn5No-44e9znRQZeaLUIDwJBhSba/view?usp=drive_link",
-    boletim: "https://drive.google.com/file/d/1Ls29Xw5IDVKNJJsLBB6kipwgJ68jOf8_/view",
+    boletim: "https://drive.google.com/file/d/18EYB8Brk9A90n4bJ4AGkxHMXGsosYIzd/view?usp=drive_link",
     alt: "Produto Max Fresh da Lótus Solutions, um neutralizador de odores bacteriostático e finalizador com odor de bambu."
   },
   {
@@ -439,7 +439,7 @@ export const CATALOG_ITEMS_VEG: Array<Product> = [
       },
     ],
     fds: "https://drive.google.com/file/d/1laOGhoTuUZ9NRwTmBi_XJW-h4RE64z8A/view?usp=sharing",
-    boletim: "https://drive.google.com/file/d/1Ls29Xw5IDVKNJJsLBB6kipwgJ68jOf8_/view",
+    boletim: "https://drive.google.com/file/d/18EYB8Brk9A90n4bJ4AGkxHMXGsosYIzd/view?usp=drive_link",
     alt: "Produto Max Fresh da Lótus Solutions, um neutralizador de odores bacteriostático e finalizador com odor de bambu."
   },
 ];
@@ -480,7 +480,7 @@ export const CATALOG_ITEMS_IMPER: Array<Product> = [
       },
     ],
     fds: "https://drive.google.com/file/d/1cKHoZtM7PR4FoXA-Mw2FUdJv7SNPenj-/view?usp=drive_link",
-    boletim: "https://drive.google.com/file/d/1hURwpDlXyaw3XRQ6Z1HHZi_WqY8kJ-mg/view",
+    boletim: "https://drive.google.com/file/d/1bZubymG4hvLY7BJoNoLfFyhmUg7PsYwK/view?usp=drive_link",
     alt: "Produto LÓTUS SAFE TECH da Lótus Solutions, um impermeabilizante de tecidos base de solvente não inflamável com tecnologia única no mercado mundial."
   },
   {
@@ -514,7 +514,7 @@ export const CATALOG_ITEMS_IMPER: Array<Product> = [
       },
     ],
     fds: "https://drive.google.com/file/d/1Yj2WIJ7zNq7X4ykVUJt2jBBZ4f4tuTLY/view?usp=drive_link",
-    boletim: "https://drive.google.com/file/d/19zMMMfMVPJgj2v4sKiLjCyo4j70jexpJ/view",
+    boletim: "https://drive.google.com/file/d/1N4nH1Nur7k0XBDuwZ51CGDZStX_9sTf/view?usp=drive_link",
     alt: "Produto LÓTUS FAST PRO da Lótus Solutions, um protetor de tecidos a base de solvente não inflamável com secagem rápida."
   },
   {
@@ -559,7 +559,8 @@ export const CATALOG_ITEMS_IMPER: Array<Product> = [
       },
     ],
     fds: "https://drive.google.com/file/d/1dlzIgm5RyfWCpybU3ZgAS6eXrgFMmJm0/view?usp=drive_link",
-    boletim: "https://drive.google.com/file/d/1oY5Ey_ozsct2P_cfKDwouaKpv_xLVtJ2/view",
+    boletim: "https://drive.google.com/file/d/1flg5ikzrr1Ryufgu1BbL0zAPDbswQZfh/view?usp=drive_link",
+    boletim_spray: "https://drive.google.com/file/d/1kBMJK__CEL9nXfTUFm-1Ir8I1-kfBcn4/view?usp=drive_link",
     alt: "Produto LÓTUS IMPERTUDO da Lótus Solutions, um impermeabilizante solvente inflamável de secagem rápida."
   },
   {
@@ -635,7 +636,7 @@ export const CATALOG_ITEMS_IMPER: Array<Product> = [
       },
     ],
     fds: "https://drive.google.com/file/d/1gkuwL6BOGx9mM8_Kv3xt91Gl_g7QQBos/view?usp=drive_link",
-    boletim: "https://drive.google.com/file/d/10fkhVOL41wf8Qby--5QwwKS-aTNJdMiM/view",
+    boletim: "https://drive.google.com/file/d/1GyzNNVRllSOvqYZvB4R79WMNUl6-iBTK/view?usp=drive_link",
     alt: "Produto LÓTUS ECO da Lótus Solutions, um impermeabilizante de tecidos base água de fácil aplicação com alta repelência para água e óleo."
   },
   {
@@ -673,7 +674,7 @@ export const CATALOG_ITEMS_IMPER: Array<Product> = [
       },
     ],
     fds: "https://drive.google.com/file/d/1GIEvKYl9Do_BNueFHUxNXZz4GjvS2o4S/view?usp=drive_link",
-    boletim: "https://drive.google.com/file/d/1cGDyHD5Y7qPOTRGI2kPd49oGlLZF4mJ9/view",
+    boletim: "https://drive.google.com/file/d/1eXK1ENfiX_PQtCmKQ5MMvPtzQ5FuZUuY/view?usp=drive_link",
     alt: "Produto LÓTUS TECH BLOCK da Lótus Solutions, um impermeabilizante de tecidos a base de água que possui efeito antiviral e antibacteriano."
   },
   {
@@ -707,7 +708,7 @@ export const CATALOG_ITEMS_IMPER: Array<Product> = [
       },
     ],
     fds: "https://drive.google.com/file/d/18HF3KRy1M4CFwBcOkh9-fxkWO1ruEduS/view?usp=drive_link",
-    boletim: "https://drive.google.com/file/d/1AaLOWpjb9HMPP_h4Ye3Uk4EGNgUYFQAu/view",
+    boletim: "https://drive.google.com/file/d/1gLbVUlBOr6YGsG8uU-mkWXxmUprrivUs/view?usp=drive_link",
     alt: "Produto LÓTUS ACQUA-PRO da Lótus Solutions, um protetor de tecidos a base de água que oferece um efeito hidrofugante ao tecido."
   },
   {
@@ -745,7 +746,7 @@ export const CATALOG_ITEMS_IMPER: Array<Product> = [
       },
     ],
     fds: "https://drive.google.com/file/d/1GCl2ojNkBEFUptE3EqbeO_djueGEOUND/view?usp=drive_link",
-    boletim: "https://drive.google.com/file/d/1blYkW5QahtORyQs3Tfg3tDIjDq7tGR7M/view",
+    boletim: "https://drive.google.com/file/d/137WntOXWOCOWaSaokvqCJ5xvoF3VXzG5/view?usp=drive_link",
     alt: "Produto LÓTUS CLEAN PROTECT da Lótus Solutions, um produto para limpeza de estofados e tecidos que já passaram pelo processo de impermeabilização."
   },
   {

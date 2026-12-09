@@ -294,7 +294,7 @@ export default function FixFlot() {
                 }}
                 onClick={() =>
                   window.open(
-                    "https://drive.google.com/file/d/1pkPh5ROm8CEyBJ3d9CegI5ukalshy4J7/view",
+                    "https://drive.google.com/file/d/16I_mhW51XQdUgEHQYmc5HW7IKWhCySt7/view?usp=drive_link",
                   )
                 }
               >
